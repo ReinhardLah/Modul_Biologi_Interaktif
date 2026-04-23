@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modul Biologi Interaktif</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <audio id="bgm" preload="auto" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+    
+<div class="mobile-frame">
+    <div id="page1" class="page active">
+        <button class="invisible-start-btn" onclick="goToPage(2)"></button>
+    </div>
+
+        <div id="sideMenu" class="side-menu">
+            <button class="close-btn" onclick="toggleMenu()">×</button>
+            <nav>
+                <h3>Daftar Halaman</h3>
+                <ul>
+                    <li onclick="goToPage(1); toggleMenu()">Halaman Utama</li>
+                    <li onclick="goToPage(2); toggleMenu()">Halaman 2</li>
+                    <li onclick="goToPage(3); toggleMenu()">Tujuan Pembelajaran</li>
+                    <li onclick="goToPage(4); toggleMenu()">Pengertian Bioteknologi</li>
+                    <li onclick="goToPage(5); toggleMenu()">Bioteknologi Konvensional</li>
+                    <li onclick="goToPage(6); toggleMenu()">Kelebihan Dan Kekurangan Bioteknologi Konvensional</li>
+                    <li onclick="goToPage(7); toggleMenu()">Contoh Bioteknologi Konvensional</li>
+                    <li onclick="goToPage(8); toggleMenu()">Contoh Bioteknologi Konvensional 2</li>
+                    <li onclick="goToPage(9); toggleMenu()">Bioteknologi Modern</li>
+                    <li onclick="goToPage(10); toggleMenu()">Mengapa Disebut "Modern"</li>
+                    <li onclick="goToPage(12); toggleMenu()">Kelebihan Bioteknologi Modern</li>
+                    <li onclick="goToPage(13); toggleMenu()">Kekurangan Bioteknologi Modern</li>
+                    <li onclick="goToPage(14); toggleMenu()">Contoh Bioteknologi Konvensional</li>
+                    <li onclick="goToPage(15); toggleMenu()">Contoh Bioteknologi Modern</li>
+                    <li onclick="goToPage(16); toggleMenu()">Pembuatan Ekoenzim</li>
+                    <li onclick="goToPage(17); toggleMenu()">Pembuatan Ekoenzim 2</li>
+                    <li onclick="goToPage(18); toggleMenu()">Pembuatan Ekoenzim 3</li>
+                    <li onclick="goToPage(19); toggleMenu()">Evaluasi</li>
+                    </ul>
+            </nav>
+        </div>
+    
+        <div id="page2" class="page">
+            <div>
+                <button class="btn-pg2" onclick="goToPage(3)">▶</button>
+                <button class="btn-menu" onclick="toggleMenu()">≡</button>
+            </div>
+        </div>
+
+
+    <div id="page3" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(4)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page4" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(5)"></button>
+            <button class="btn-nav-back" onclick="goToPage(3)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page5" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(6)"></button>
+            <button class="btn-nav-back" onclick="goToPage(4)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page6" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(7)"></button>
+            <button class="btn-nav-back" onclick="goToPage(5)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page7" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(8)"></button>
+            <button class="btn-nav-back" onclick="goToPage(6)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page8" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(9)"></button>
+            <button class="btn-nav-back" onclick="goToPage(7)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page9" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(10)"></button>
+            <button class="btn-nav-back" onclick="goToPage(8)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page10" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(12)"></button>
+            <button class="btn-nav-back" onclick="goToPage(9)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page12" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(13)"></button>
+            <button class="btn-nav-back" onclick="goToPage(10)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page13" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(14)"></button>
+            <button class="btn-nav-back" onclick="goToPage(12)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page14" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(15)"></button>
+            <button class="btn-nav-back" onclick="goToPage(13)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+        <div id="page15" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(16)"></button>
+            <button class="btn-nav-back" onclick="goToPage(14)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+    <div id="page16" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(17)"></button>
+            <button class="btn-nav-back" onclick="goToPage(15)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+    <div id="page17" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(18)"></button>
+            <button class="btn-nav-back" onclick="goToPage(16)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+    <div id="page18" class="page">
+        <div>
+            <button class="btn-nav-next" onclick="goToPage(19)"></button>
+            <button class="btn-nav-back" onclick="goToPage(17)"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+    <div id="page19" class="page">
+        <div>
+            <button class="btn-nav-back" onclick="goToPage(18)"></button>
+            <button class="btn-nav-next" onclick="goToPage()"></button>
+            <button class="btn-nav-eval" onclick="goToPage()"></button>
+            <button class="btn-menu-forall" onclick="toggleMenu()">≡</button>
+        </div>
+    </div>
+
+
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
